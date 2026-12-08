@@ -1,5 +1,5 @@
-// tests/test-battle-queue.cpp - console test for BattleQueue. Owner: C
-// Run from echoes-of-eldoria: make test-battle-queue
+// tests for the battle queue
+
 #include <cassert>
 #include <iostream>
 #include "D:\DSA_FINAL_PROJECT\echoes-of-eldoria\src\battle\battle-queue.h"
