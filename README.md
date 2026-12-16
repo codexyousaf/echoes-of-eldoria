@@ -146,9 +146,10 @@ Balance (200,000 simulated runs per route):
 ## Team
 
 Member 
-Khansa Khan  Rao Ansar Shahzad 
-Syeda Ume-Masooma 
-Yousaf Arshad 
+Khansa Khan \
+Rao Ansar Shahzad \
+Syeda Ume-Masooma \
+Yousaf Arshad \
 
 
 Workflow: feature branches, pull requests into `main`, and a review ring . The project finished with 27 merged pull requests and 51 commits.
