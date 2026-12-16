@@ -186,9 +186,5 @@ It will include:
 | Data Structures | 7 |
 
 ---
-## Data Structures Documentation
-
-- [Array Inventory](Arrayinventory.md)
-- [Circular Queue](circularqueue.md)
 
 **Echoes of Eldoria — Every Choice Shapes Your Journey.**
