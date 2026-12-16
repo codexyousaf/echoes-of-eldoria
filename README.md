@@ -8,9 +8,6 @@ Echoes of Eldoria is a story game with a graphical window (C++17 and raylib). Th
 
 The goal of the project is to show seven data structures, all written from scratch without STL containers, each doing a visible job inside one real program.
 
-## Screenshots
-
-See the Appendix of the project report for screenshots of the title screen, story screen, battle screen, ending screen and codex.
 
 ## Data structures
 
@@ -148,16 +145,15 @@ Balance (200,000 simulated runs per route):
 
 ## Team
 
-| Member | Roll number |
+| Member | 
 |---|---|
-| Khansa Khan | FA25-BCS-040 |
-| Rao Ansar Shahzad | FA25-BCS-070 |
-| Syeda Ume-Masooma | FA25-BCS-100 |
-| Yousaf Arshad | FA25-BCS-172 |
+| Khansa Khan | 
+| Rao Ansar Shahzad | 
+| Syeda Ume-Masooma |
+| Yousaf Arshad |
 
-Submitted to: Prof. Abdul Karim Shahid
 
-Workflow: feature branches, pull requests into `main`, and a review ring (A reviews B, B reviews C, C reviews D, D reviews A). The project finished with 27 merged pull requests and 51 commits.
+Workflow: feature branches, pull requests into `main`, and a review ring . The project finished with 27 merged pull requests and 51 commits.
 
 ---
 
