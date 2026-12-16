@@ -149,7 +149,7 @@ Member
 Khansa Khan \
 Rao Ansar Shahzad \
 Syeda Ume-Masooma \
-Yousaf Arshad \
+Yousaf Arshad 
 
 
 Workflow: feature branches, pull requests into `main`, and a review ring . The project finished with 27 merged pull requests and 51 commits.
