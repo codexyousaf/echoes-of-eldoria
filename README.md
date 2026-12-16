@@ -145,10 +145,10 @@ Balance (200,000 simulated runs per route):
 
 ## Team
 
-| Member | 
-|---|---|
-| Khansa Khan | 
-| Rao Ansar Shahzad | 
+| Member |
+|---|
+| Khansa Khan |
+| Rao Ansar Shahzad |
 | Syeda Ume-Masooma |
 | Yousaf Arshad |
 
