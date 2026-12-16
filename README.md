@@ -140,6 +140,8 @@ Balance (200,000 simulated runs per route):
 | `docs/data-structures/story-tree.md` | N-ary tree |
 | `docs/data-structures/path-stack.md` | Stack |
 | `docs/data-structures/quest-list.md` | Singly linked list |
+| `docs/data-structures/array-inventory.md` | Array (Inventory) |
+| `docs/data-structures/circular-queue.md` | Circular queue (MessageQueue) |
 | `docs/battle-queue.md` | Queue |
 | `docs/codex-bst.md` | Binary search tree |
 
