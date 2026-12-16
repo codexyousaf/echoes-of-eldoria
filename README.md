@@ -142,8 +142,8 @@ Balance (200,000 simulated runs per route):
 | `docs/data-structures/quest-list.md` | Singly linked list |
 | `docs/data-structures/array-inventory.md` | Array (Inventory) |
 | `docs/data-structures/circular-queue.md` | Circular queue (MessageQueue) |
-| `docs/battle-queue.md` | Queue |
-| `docs/codex-bst.md` | Binary search tree |
+| `docs/data-structures/battle-queue.md` | Queue |
+| `docs/data-structures/codex-bst.md` | Binary search tree |
 
 ## Team
 
